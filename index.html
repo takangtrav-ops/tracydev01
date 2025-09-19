@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MySite — Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="container site-header">
+    <a class="brand" href="index.html">
+      <div class="logo">MS</div>
+      <div>
+        <strong>MySite</strong><br><small style="color:#6b7280">Clean · Light · Modern</small>
+      </div>
+    </a>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Beautiful pages. Minimal fuss.</h1>
+        <p>Create a clear online presence with a calm blue & grey design, optimized for readability and quick updates.</p>
+        <a class="cta" href="services.html">View Services</a>
+      </div>
+      <div class="hero-right">
+        <div style="text-align:center;">
+          <strong style="color:var(--accent-blue);font-size:20px">Welcome!</strong>
+          <div style="font-size:12px;color:#667085;margin-top:6px">Ready-made pages to start from</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Highlights">
+      <div class="card">
+        <h3>Fast Setup</h3>
+        <p>Copy the files, edit the text, and you’re live. Simple structure — easy to maintain.</p>
+      </div>
+      <div class="card">
+        <h3>Responsive</h3>
+        <p>Layouts adapt to phones, tablets and desktop — no extra work needed.</p>
+      </div>
+      <div class="card">
+        <h3>Customizable</h3>
+        <p>Color variables and CSS variables make it simple to tweak the look to your brand.</p>
+      </div>
+    </section>
+
+    <section style="margin-top:22px;" class="card">
+      <h3>Get started</h3>
+      <p>Open <code>index.html</code>, modify the text, and point your domain to the folder — that's it.</p>
+    </section>
+
+    <footer class="site-footer">
+      © <span id="year"></span> MySite — Built with light blue & grey.
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

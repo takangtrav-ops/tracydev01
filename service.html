@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MySite — Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="container site-header">
+    <a class="brand" href="index.html">
+      <div class="logo">MS</div>
+      <div><strong>MySite</strong><br><small style="color:#6b7280">Services</small></div>
+    </a>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2 style="color:var(--accent-blue)">Services</h2>
+      <p>We offer simple web solutions to get you online fast.</p>
+    </section>
+
+    <section class="services-list">
+      <div class="service">
+        <h4>Design & Templates</h4>
+        <p>Customizable templates built with accessibility best-practices.</p>
+      </div>
+      <div class="service">
+        <h4>Site Setup</h4>
+        <p>Deploy to Netlify, GitHub Pages or your preferred host — we’ll provide guidance.</p>
+      </div>
+      <div class="service">
+        <h4>Small Business Pages</h4>
+        <p>Simple service pages, contact forms, and a polished presence for your business.</p>
+      </div>
+      <div class="service">
+        <h4>Maintenance</h4>
+        <p>Periodic updates, content edits, and minor feature additions.</p>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h3>Contact</h3>
+      <p>Prefer email? <strong>hello@example.com</strong> — or use your own contact system to collect leads.</p>
+    </section>
+
+    <footer class="site-footer">
+      <a href="index.html" style="color:var(--accent-blue);text-decoration:none">Back to Home</a> · © <span id="year3"></span>
+    </footer>
+  </main>
+
+  <script>document.getElementById('year3').textContent = new Date().getFullYear();</script>
+</body>
+</html>

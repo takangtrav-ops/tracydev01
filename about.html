@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MySite — About</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="container site-header">
+    <a class="brand" href="index.html">
+      <div class="logo">MS</div>
+      <div><strong>MySite</strong><br><small style="color:#6b7280">About</small></div>
+    </a>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Services</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2 style="color:var(--accent-blue)">About Us</h2>
+      <div class="profile">
+        <div class="avatar">T</div>
+        <div>
+          <p><strong>Tracy / MySite</strong></p>
+          <p>We craft simple, elegant website templates with clarity and accessibility in mind. Our focus is readable typography, subtle colors, and layouts that work everywhere.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Our values</h3>
+      <div class="grid">
+        <div>
+          <h4 style="margin:0;color:var(--medium-blue)">Clarity</h4>
+          <p style="margin:6px 0 0">Design that communicates. No noise.</p>
+        </div>
+        <div>
+          <h4 style="margin:0;color:var(--medium-blue)">Performance</h4>
+          <p style="margin:6px 0 0">Small, fast files that load instantly.</p>
+        </div>
+        <div>
+          <h4 style="margin:0;color:var(--medium-blue)">Accessibility</h4>
+          <p style="margin:6px 0 0">Readable contrast and responsive layouts.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      Back to <a href="index.html" style="color:var(--accent-blue);text-decoration:none">Home</a> — © <span id="year2"></span>
+    </footer>
+  </main>
+
+  <script>document.getElementById('year2').textContent = new Date().getFullYear();</script>
+</body>
+</html>
